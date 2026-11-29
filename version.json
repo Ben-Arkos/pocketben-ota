@@ -1,0 +1,8 @@
+{
+  "version": 59,
+  "version_name": "v59",
+  "notes": "Thêm màn hình Cập nhật OTA tích hợp mã QR hỗ trợ qua Telegram (@ROMCLOUDV2) và tự cứu hộ TrimUI StockOS.",
+  "love_url": "https://github.com/Ben-Arkos/pocketben-ota/releases/download/v59/DauTruongPocketBen.love",
+  "love_sha256": "55ed3de087b8fdfa667e43cdb12d01bb176638e2d04c43178c3b3d69687aea1a",
+  "sh_url": "https://github.com/Ben-Arkos/pocketben-ota/releases/download/v59/DauTruongPocketBen.sh"
+}
